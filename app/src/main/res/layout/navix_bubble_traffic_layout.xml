@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/navix_bubble_traffic_bg"
+    android:id="@+id/navix_bubble_traffic_layout">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:orientation="horizontal"
+        >
+
+        <TextView
+            android:id="@+id/navix_bubble_traffic_content"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="16dp"
+            android:gravity="center_vertical"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:text=""
+            />
+
+        <!--        <View-->
+        <!--            android:layout_width="1dp"-->
+        <!--            android:layout_height="match_parent"-->
+        <!--            android:background="#FFF"-->
+        <!--            android:layout_marginTop="8dp"-->
+        <!--            android:layout_marginBottom="7dp"-->
+        <!--            android:layout_marginStart="7dp"-->
+        <!--            android:layout_marginEnd="7dp"-->
+        <!--            />-->
+
+        <!--        <TextView-->
+        <!--            android:id="@+id/navix_bubble_traffic_time"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="33dp"-->
+        <!--            android:layout_marginEnd="17dp"-->
+        <!--            android:gravity="center_vertical"-->
+        <!--            android:textColor="#FFFFFF"-->
+        <!--            android:textSize="18sp"-->
+        <!--            android:textStyle="bold"-->
+        <!--            android:text=""-->
+        <!--            />-->
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/navix_bubble_traffic_l2"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        >
+
+        <ImageView
+            android:id="@+id/navix_bubble_traffic_light_icon"
+            android:layout_width="16dp"
+            android:layout_height="8dp"
+            android:background="@drawable/navix_icon_traffic_light"
+            android:layout_marginStart="8dp"
+            android:layout_gravity="center_vertical"
+            android:visibility="visible"/>
+
+        <TextView
+            android:id="@+id/navix_bubble_traffic_l2_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="7dp"
+            android:layout_marginEnd="17dp"
+            android:layout_gravity="center_vertical"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FF2B00"
+            />
+    </LinearLayout>
+
+</LinearLayout>
