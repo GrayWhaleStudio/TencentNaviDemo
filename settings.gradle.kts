@@ -9,6 +9,11 @@ pluginManagement {
         }
         mavenCentral()
         gradlePluginPortal()
+
+        // 阿里云仓库（如果使用性能分析，需要在这里添加插件仓库）
+        maven {
+            url = uri("https://maven.aliyun.com/nexus/content/repositories/releases/")
+        }
     }
 }
 dependencyResolutionManagement {
@@ -16,6 +21,10 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+
+        maven {
+            url = uri("https://maven.aliyun.com/nexus/content/repositories/releases/")
+        }
     }
 }
 

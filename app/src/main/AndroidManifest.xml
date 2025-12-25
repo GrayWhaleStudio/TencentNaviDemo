@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     package="com.example.tencentnavidemo">
 
     <!-- 通过GPS得到精确位置 -->
@@ -28,6 +29,18 @@
     <!--    <uses-permission-->
     <!--        android:name="android.permission.READ_PHONE_STATE" />-->
 
+    <!--  悬浮窗权限  -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <!-- 允许应用使用前台服务 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- 如果应用需要在前台服务中使用摄像头 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+    <!-- 如果应用需要在前台服务中使用麦克风 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <!-- 允许前台服务发送通知 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
     <application
         android:name=".NavApplication"
         android:allowBackup="true"
@@ -51,5 +64,14 @@
             </intent-filter>
         </activity>
         <activity android:name=".navi.SimulationNavActivity" />
+
+        <activity android:name=".apm.LeakActivity" />
+
+        <service
+            android:name=".foreground.MyForegroundService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback|mediaProjection|microphone|camera"
+            tools:ignore="ForegroundServicePermission" />
     </application>
 </manifest>

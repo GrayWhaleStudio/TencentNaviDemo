@@ -69,9 +69,14 @@ dependencies {
     // 腾讯地图语音依赖
     implementation("com.tencent.map:tencent-map-nav-sdk-tts:6.12.1")
 
+    // 引入阿里云监控
+    implementation ("com.aliyun.ams:alicloud-apm:2.3.0")
+
     // demo依赖
     //noinspection UseTomlInstead,GradleDependency
 //    implementation("androidx.appcompat:appcompat:1.0.1")
+
+//    implementation ("androidx.appcompat:appcompat:1.7.0")
     //noinspection UseTomlInstead,GradleDependency
     implementation("androidx.recyclerview:recyclerview:1.2.1")
 }

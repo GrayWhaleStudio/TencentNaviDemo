@@ -29,6 +29,16 @@
         android:padding="4dp"
         />
 
+    <Button
+        android:id="@+id/btn_test_crash"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/purple_500"
+        android:text="@string/bkfx"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recycler_view"
         android:layout_width="match_parent"

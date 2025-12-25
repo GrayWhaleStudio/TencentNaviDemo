@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">TencentNaviDemo</string>
+    <string name="崩溃分析按钮">触发崩溃分析测试</string>
+    <string name="bkfx">触发崩溃分析测试</string>
 </resources>
