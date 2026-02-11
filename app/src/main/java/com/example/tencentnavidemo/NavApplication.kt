@@ -4,11 +4,11 @@ import android.app.Application
 import com.tencent.navix.api.NavigatorConfig
 import com.tencent.navix.api.NavigatorZygote
 import com.tencent.tencentmap.mapsdk.maps.TencentMapInitializer
+import com.tencent.trackx.api.TrackerXCreator
 
 class NavApplication : Application() {
     override fun onCreate() {
         super.onCreate()
-
         // 设置同意地图SDK隐私协议
         TencentMapInitializer.setAgreePrivacy(applicationContext, true)
         TencentMapInitializer.start(applicationContext)
@@ -22,5 +22,7 @@ class NavApplication : Application() {
 
         NavigatorZygote.with(applicationContext).init(config)
         NavigatorZygote.with(applicationContext).start()
+
+        TrackerXCreator.setUserAgreePrivacy(true);
     }
 }
