@@ -65,7 +65,7 @@
 
         <meta-data
             android:name="TencentMapSDK"
-            android:value="GNFBZ-VHVKI-VODGO-UPWVO-Y35MV-FABTV" />
+            android:value="4VTBZ-FIKK5-RXIIR-IE6ZV-5ON3F-EZB6K" />
 
         <activity
             android:name=".MainActivity"

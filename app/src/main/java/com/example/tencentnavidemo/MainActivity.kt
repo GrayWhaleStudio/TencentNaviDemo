@@ -82,9 +82,9 @@ class MainActivity : BasePermissionActivity() {
             Log.i(TAG,"开始初始化轨迹云...")
             mTrackX?.init(
                 InitConfig.newBuilder()
-                    .appKey("GNFBZ-VHVKI-VODGO-UPWVO-Y35MV-FABTV")
-                    .deviceId("your_device_id")
-                    .secretKey("OagDIqqQUKAbUrFupGpWF128vR3P3fSN")
+                    .appKey("4VTBZ-FIKK5-RXIIR-IE6ZV-5ON3F-EZB6K")
+                    .deviceId("1000000014")
+                    .secretKey("CiV82K5O9ZSsUQB4S0EFTuC8VSYeRQrr")
                     .debuggable(true)
                     .build(), object : InitCallback {
                     override fun onInitResult(result: InitResult) {
@@ -102,7 +102,7 @@ class MainActivity : BasePermissionActivity() {
                                         "689bec49ba3cf9402c4e5e50",  // 服务id
                                         "华为P40" // 终端名称
                                     )
-                                        .entityId("your_device_id") // 终端id
+                                        .entityId("1000000014") // 终端id
                                         .entityDesc("我是终端描述") // 终端描述
                                         .entityFields("{\"name\":\"张三\"}") // 终端自定义字段
                                         .build())
